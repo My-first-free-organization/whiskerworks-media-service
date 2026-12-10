@@ -1,2 +1,8 @@
 # whiskerworks-media-service
-WhiskerWorks media service: part of the cat-commerce platform
+
+Owns the **media** domain of WhiskerWorks.
+
+## Run
+```bash
+npm ci && npm run dev
+```
